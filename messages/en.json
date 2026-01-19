@@ -1,0 +1,12 @@
+{
+  "HomePage": {
+    "title": "Welcome to our website",
+    "description": "This is description in English",
+    "button": "Learn more"
+  },
+  "Navigation": {
+    "home": "Home",
+    "about": "About",
+    "contact": "Contact"
+  }
+}

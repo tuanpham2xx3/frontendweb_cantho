@@ -1,0 +1,12 @@
+{
+  "HomePage": {
+    "title": "Chào mừng đến với website",
+    "description": "Đây là mô tả bằng tiếng Việt",
+    "button": "Xem thêm"
+  },
+  "Navigation": {
+    "home": "Trang chủ",
+    "about": "Giới thiệu",
+    "contact": "Liên hệ"
+  }
+}
