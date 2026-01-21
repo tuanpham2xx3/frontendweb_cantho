@@ -1,41 +1,70 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Frontend Web Cần Thơ
+
+> Next.js web application with Vietnamese and English language support
+
+## Features
+
+- 🌍 Internationalization (Vietnamese/English)
+- ⚡ Next.js 16 with App Router
+- 🎨 Tailwind CSS 4
+- 📝 TypeScript
 
 ## Getting Started
 
-First, run the development server:
+### Installation
+
+```bash
+npm install
+```
+
+### Development
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-npm run dev - Chạy development server
-npm run build - Build production
-npm run start - Chạy production server
-npm run lint - Kiểm tra lỗi ESLint
+Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### Available URLs
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- Vietnamese: `http://localhost:3000/vi`
+- English: `http://localhost:3000/en`
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Scripts
 
-## Learn More
+```bash
+npm run dev      # Start development server
+npm run build    # Build for production
+npm start        # Start production server
+npm run lint     # Run ESLint
+```
 
-To learn more about Next.js, take a look at the following resources:
+## i18n
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Translation files are located in `messages/`:
+- `messages/vi.json` - Vietnamese
+- `messages/en.json` - English
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+For detailed implementation guide, see [i18n Flow Documentation](docs/i18n-flow.md)
 
-## Deploy on Vercel
+## Tech Stack
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+- Next.js 16.1.3
+- next-intl 4.7.0
+- React 19.2.3
+- TypeScript 5
+- Tailwind CSS 4
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Project Structure
+
+```
+app/[locale]/          # Locale-based routing
+components/            # Reusable components
+messages/             # Translation files
+i18n/                 # i18n configuration
+docs/                 # Documentation
+```
+
+---
+
+Made with ❤️ in Vietnam
